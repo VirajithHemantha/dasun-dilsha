@@ -3,7 +3,7 @@
  * Paste into Extensions > Apps Script of the RSVP spreadsheet, then Deploy > New deployment > Web app.
  */
 
-const SPREADSHEET_ID = '1TbyrQ5dKvYW0xJJH3AJBe9P4zhzMupstMf9i5HfhKrE';
+const SPREADSHEET_ID = '1P7HK5LlvtbG49mc1c9Ik49vnzBTBghLCZPUm7rD_wBw';
 const SHEET_NAME = 'RSVP';
 const TIME_ZONE = 'Asia/Colombo';
 
@@ -24,6 +24,10 @@ function doPost(e) {
     const p = (e && e.parameter) || {};
     const sheet = getSheet_();
     const guests = Number(p.guests || 0);
+
+    if (!String(p.name || '').trim()) {
+      return json_({ ok: false, error: 'Name is required' });
+    }
 
     sheet.appendRow([
       Utilities.formatDate(new Date(), TIME_ZONE, 'yyyy-MM-dd HH:mm:ss'),
