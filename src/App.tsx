@@ -421,7 +421,7 @@ export default function WeddingInvitation() {
                       විවාහ ආරාධනයයි
                     </h2>
                     <p className="text-xl md:text-2xl text-white tracking-[0.2em] md:tracking-[0.3em] drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)] mt-4">
-                      {INVITATION.couple.bride} සහ {INVITATION.couple.groom}
+                      {INVITATION.couple.groom} සහ {INVITATION.couple.bride}
                     </p>
                   </motion.div>
 
@@ -484,7 +484,7 @@ export default function WeddingInvitation() {
                       transition={{ duration: 2, delay: 1.2 }}
                       className="text-4xl md:text-6xl text-white tracking-[0.2em] font-bold drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)] text-center leading-normal whitespace-nowrap"
                     >
-                      {INVITATION.couple.bride} <span className="text-3xl md:text-5xl opacity-90 italic mx-1 md:mx-3">&</span> {INVITATION.couple.groom}
+                      {INVITATION.couple.groom} <span className="text-3xl md:text-5xl opacity-90 italic mx-1 md:mx-3">&</span> {INVITATION.couple.bride}
                     </motion.p>
                   </div>
                 </motion.div>
