@@ -5,37 +5,36 @@ import { PREFIXES, decodeGuest, guestGreeting } from "./guestLink";
 
 const INVITATION = {
   couple: {
-    bride: "නිපුනි",
-    groom: "දනුක",
-    brideFull: "නිපුනි සෙව්වන්දි",
-    groomFull: "දනුක මධුෂාන්",
+    bride: "දිල්ෂා",
+    groom: "දසුන්",
+    brideFull: "දිල්ෂා",
+    groomFull: "දසුන්",
   },
   family: {
-    brideFather: "ඩබ්.එම්. සුනිල් පෙරේරා මහතා සහ",
-    brideMother: "කේ.ඒ. දීපිකා කුමාරි මහත්මියගේ ආදරණීය දියණිය",
-    groomFather: "එච්.ජී. රංජිත් ජයසිංහ මහතා සහ",
-    groomMother: "එස්.එම්. දමයන්ති මල්කාන්ති මහත්මියගේ ආදරණීය පුත්",
+    brideFather: "තිලක් අමරසේන මහතාගේ",
+    brideMother: "ආදරණීය දියණිය",
+    groomFather: "අමිත් ජයවර්ධන මහතාගේ",
+    groomMother: "ආදරණීය පුත්",
   },
   date: {
-    displayNumeric: "20 . 11 . 2027",
-    displayLong: "වර්ෂ 2027 ක් වූ නොවැම්බර් මස 20 වන දින",
-    countdownTarget: "2027-11-20T09:32:00+05:30",
-    countdownCaption: "2027 නොවැම්බර් 20 සෙනසුරාදා",
+    displayNumeric: "08 . 01 . 2027",
+    displayLong: "වර්ෂ 2027 ක් වූ ජනවාරි මස 08 වන දින",
+    countdownTarget: "2027-01-08T09:30:00+05:30",
+    countdownCaption: "2027 ජනවාරි 08 සිකුරාදා",
   },
   time: {
-    ceremonyStart: "පෙ.ව. 9:32",
-    ceremonyEnd: "ප.ව. 3:30",
-    registration: "පෙ.ව. 11:00",
-    welcome: "පෙ.ව. 9:00",
+    ceremonyStart: "පෙ.ව. 9:30",
+    ceremonyEnd: "ප.ව. 4:00",
   },
   venue: {
-    name: "Cinnamon Grand",
-    city: "Colombo",
-    nameSinhala: "සිනමන් ග්‍රෑන්ඩ්",
-    addressSinhala: "අංක 77, ගාලු පාර, කොළඹ 03.",
-    image: "/Gemini_Generated_Image_vhxsegvhxsegvhxs.jpg",
-    mapQuery: "Cinnamon Grand, 77 Galle Road, Colombo 03",
-    googleMapsLink: "https://www.google.com/maps/search/?api=1&query=Cinnamon+Grand+Colombo",
+    name: "Grand Mondo Luxury Banquet",
+    city: "Homagama",
+    nameSinhala: "ග්‍රෑන්ඩ් මොන්ඩෝ ලක්ෂරි බැන්කට්",
+    addressSinhala: "හෝමාගම",
+    // Set to a path in /public to show a venue picture above the venue name
+    image: "" as string,
+    mapQuery: "Grand Mondo Luxury Banquet, Homagama, Sri Lanka",
+    googleMapsLink: "https://www.google.com/maps/search/?api=1&query=Grand+Mondo+Luxury+Banquet+Homagama",
   },
 
 } as const;
@@ -401,7 +400,7 @@ export default function WeddingInvitation() {
               onEnded={() => setIsOpened(true)}
               onError={(e) => { console.error("Video error:", e); setIsOpened(true); }}
             >
-              <source src={encodeURI("/Dancers_perform_during_wedding_c…_6d96794b (online-video-cutter.com).mp4")} type="video/mp4" />
+              <source src="/gemini_generated_video_73391392.mp4" type="video/mp4" />
             </video>
 
             {!hasStarted && (
@@ -677,21 +676,21 @@ export default function WeddingInvitation() {
                     initial={{ opacity: 0, scale: 0.9 }}
                     whileInView={{ opacity: 1, scale: 1 }}
                     viewport={{ once: true }}
-                    className="relative z-20 mx-auto mt-4 flex justify-center"
+                    className="relative z-0 mx-auto mt-4 flex justify-center"
                   >
                     <div
                       className="pointer-events-none absolute left-1/2 bottom-6 -translate-x-1/2 w-[260px] h-[260px] md:w-[340px] md:h-[340px] rounded-full bg-[radial-gradient(circle,rgba(216,180,95,0.45)_0%,rgba(216,180,95,0.12)_55%,transparent_72%)]"
                       aria-hidden="true"
                     />
                     <img
-                      src="/Traditional_Wedding_Couple_Portrait-removebg-preview.png"
+                      src="/Elegant%20South%20Asian%20Wedding%20Couple%20(1).png"
                       alt={`${INVITATION.couple.bride} සහ ${INVITATION.couple.groom}`}
-                      className="relative h-72 md:h-96 w-auto object-contain [mask-image:linear-gradient(to_bottom,black_82%,transparent)]"
+                      className="relative h-72 md:h-96 w-auto object-contain"
                     />
                   </motion.div>
 
                   <div className="relative z-10 w-full max-w-[600px] mx-auto -mt-24 md:-mt-32 rounded-[160px_160px_28px_28px] p-[1.5px] bg-gradient-to-b from-[#e7cf8c] via-[#b98a2f] to-[#8c6420] shadow-[0_40px_80px_-40px_rgba(120,86,30,0.6)]">
-                    <div className="relative rounded-[158px_158px_26.5px_26.5px] bg-[#fcf8ee]/95 px-6 pt-36 pb-10 md:px-14 md:pt-48 md:pb-12 flex flex-col items-center leading-relaxed text-[0.95rem] md:text-lg">
+                    <div className="relative rounded-[158px_158px_26.5px_26.5px] bg-[#fcf8ee] px-6 pt-16 pb-10 md:px-14 md:pt-20 md:pb-12 flex flex-col items-center leading-relaxed text-[0.95rem] md:text-lg">
                       <div className="pointer-events-none absolute inset-2.5 rounded-[148px_148px_20px_20px] border border-[#b98a2f]/25" aria-hidden="true" />
                       <div className="pointer-events-none absolute bottom-5 left-5 h-7 w-7 border-b border-l border-[#b98a2f]/50 rounded-bl-lg" aria-hidden="true" />
                       <div className="pointer-events-none absolute bottom-5 right-5 h-7 w-7 border-b border-r border-[#b98a2f]/50 rounded-br-lg" aria-hidden="true" />
@@ -798,7 +797,7 @@ export default function WeddingInvitation() {
                             icon: Clock,
                             latin: "Time",
                             label: "වේලාව",
-                            value: `පෝරුව චාරිත්‍ර ${INVITATION.time.ceremonyStart}ට`,
+                            value: `පෝරුව චාරිත්‍ර ${INVITATION.time.ceremonyStart}ට\nඋත්සවය ${INVITATION.time.ceremonyStart} - ${INVITATION.time.ceremonyEnd}`,
                           },
                           {
                             icon: MapPin,
@@ -832,7 +831,7 @@ export default function WeddingInvitation() {
                               <span className="mt-0.5 text-[0.8rem] font-semibold text-[#8a7a60]">
                                 {item.label}
                               </span>
-                              <span className="mt-1.5 text-[1.05rem] md:text-[1.2rem] font-bold leading-snug text-[#8c6420]">
+                              <span className="mt-1.5 whitespace-pre-line text-[1.05rem] md:text-[1.2rem] font-bold leading-snug text-[#8c6420]">
                                 {item.value}
                               </span>
                             </motion.div>
@@ -932,13 +931,15 @@ export default function WeddingInvitation() {
                 >
                   <div className="flex flex-col justify-center">
                     <div className="flex flex-col items-center gap-3 px-8 py-9 text-center bg-[#fcf8ee] border border-[#b98a2f]/35 rounded-[26px_26px_18px_18px] shadow-[0_16px_36px_-26px_rgba(120,86,30,0.45)]">
-                      <img
-                        src={INVITATION.venue.image}
-                        alt={INVITATION.venue.nameSinhala}
-                        loading="lazy"
-                        draggable={false}
-                        className="mb-2 w-full max-w-[440px] select-none rounded-2xl opacity-95"
-                      />
+                      {INVITATION.venue.image && (
+                        <img
+                          src={INVITATION.venue.image}
+                          alt={INVITATION.venue.nameSinhala}
+                          loading="lazy"
+                          draggable={false}
+                          className="mb-2 w-full max-w-[440px] select-none rounded-2xl opacity-95"
+                        />
+                      )}
                       <div className="flex flex-col gap-1">
                         <span className="label-latin text-[0.62rem] uppercase tracking-[0.3em] text-[#b98a2f]">
                           Venue

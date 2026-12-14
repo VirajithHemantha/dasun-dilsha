@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link2, Copy, Check, MessageSquareText } from 'lucide-react';
 import { PREFIXES, encodeGuest } from './guestLink';
 
-const COUPLE_SIGNATURE = 'දනුක සහ නිපුනි';
+const COUPLE_SIGNATURE = 'දසුන් සහ දිල්ෂා';
 
 const buildMessage = (guestName: string, prefix: string, url: string) =>
   `ආදරණීය ${guestName} ${prefix} ❤️

@@ -1,5 +1,5 @@
 /**
- * Wedding RSVP receiver for Nipuni & Danuka.
+ * Wedding RSVP receiver for Dasun & Dilsha.
  * Paste into Extensions > Apps Script of the RSVP spreadsheet, then Deploy > New deployment > Web app.
  */
 
