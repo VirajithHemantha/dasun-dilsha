@@ -952,7 +952,7 @@ export default function WeddingInvitation() {
                           Venue
                         </span>
                         <h3 className="font-bold text-[#8c6420] text-[1.2rem] leading-[1.35]">
-                          {INVITATION.venue.nameSinhala}
+                          {INVITATION.venue.name}
                         </h3>
                         <p className="text-[0.95rem] text-[#8a7a60]">
                           {INVITATION.venue.addressSinhala}
