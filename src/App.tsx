@@ -11,9 +11,9 @@ const INVITATION = {
     groomFull: "දසුන්",
   },
   family: {
-    brideFather: "තිලක් අමරසේන මහතා සහ මහත්මියගේ",
+    brideFather: "තිලක් අමරසේන මහතාගේ සහ එම මහත්මියගේ",
     brideMother: "ආදරණීය දියණිය",
-    groomFather: "අමිත් ජයවර්ධන මහතා සහ මහත්මියගේ",
+    groomFather: "අමිත් ජයවර්ධන මහතාගේ සහ එම මහත්මියගේ",
     groomMother: "ආදරණීය පුත්",
   },
   date: {
@@ -649,6 +649,27 @@ export default function WeddingInvitation() {
                       </p>
                     </motion.div>
                   </div>
+
+                  {/* Scroll down to the invitation details */}
+                  <motion.button
+                    type="button"
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    transition={{ delay: 1.2, duration: 0.8 }}
+                    onClick={() =>
+                      document.getElementById("details")?.scrollIntoView({ behavior: "smooth", block: "start" })
+                    }
+                    className="absolute inset-x-0 -bottom-6 z-20 mx-auto flex h-12 w-max items-center gap-2 rounded-full border border-[#e7cf8c] bg-[#8c6420] px-6 text-sm font-bold text-white shadow-[0_12px_24px_-8px_rgba(120,86,30,0.7)] transition-colors hover:bg-[#6f4e17] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8c6420]"
+                  >
+                    පහළට යන්න
+                    <motion.span
+                      animate={{ y: [0, 4, 0] }}
+                      transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}
+                      aria-hidden="true"
+                    >
+                      <ChevronDown className="h-5 w-5" />
+                    </motion.span>
+                  </motion.button>
                 </div>
               </motion.div>
             </section>
