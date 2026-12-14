@@ -11,19 +11,20 @@ const INVITATION = {
     groomFull: "දසුන්",
   },
   family: {
-    brideFather: "තිලක් අමරසේන මහතාගේ",
+    brideFather: "තිලක් අමරසේන මහතා සහ මහත්මියගේ",
     brideMother: "ආදරණීය දියණිය",
-    groomFather: "අමිත් ජයවර්ධන මහතාගේ",
+    groomFather: "අමිත් ජයවර්ධන මහතා සහ මහත්මියගේ",
     groomMother: "ආදරණීය පුත්",
   },
   date: {
     displayNumeric: "08 . 01 . 2027",
     displayLong: "වර්ෂ 2027 ක් වූ ජනවාරි මස 08 වන දින",
-    countdownTarget: "2027-01-08T09:30:00+05:30",
+    countdownTarget: "2027-01-08T09:00:00+05:30",
     countdownCaption: "2027 ජනවාරි 08 සිකුරාදා",
   },
   time: {
-    ceremonyStart: "පෙ.ව. 9:30",
+    poruwa: "පෙ.ව. 9:30",
+    ceremonyStart: "පෙ.ව. 9:00",
     ceremonyEnd: "ප.ව. 4:00",
   },
   venue: {
@@ -739,7 +740,7 @@ export default function WeddingInvitation() {
                         </div>,
 
                         <div key="invite" className="mt-8 w-full rounded-2xl border border-dashed border-[#b98a2f]/45 bg-[#b98a2f]/[0.06] px-5 py-6 md:px-8 flex flex-col items-center">
-                          <p className="text-[#6b5a40]">අතිනත ගැනීමේ ප්‍රීති නිමිත්තෙන්</p>
+                          <p className="text-[#6b5a40]">අතිනත ගැනීමේ ප්‍රීතිය නිමිත්තෙන්</p>
                           {decodedGuest ? (
                             <>
                               <p className="mt-4 text-[#8a7a60]">ආදරණීය</p>
@@ -797,7 +798,7 @@ export default function WeddingInvitation() {
                             icon: Clock,
                             latin: "Time",
                             label: "වේලාව",
-                            value: `පෝරුව චාරිත්‍ර ${INVITATION.time.ceremonyStart}ට\nඋත්සවය ${INVITATION.time.ceremonyStart} - ${INVITATION.time.ceremonyEnd}`,
+                            value: `පෝරුව චාරිත්‍ර ${INVITATION.time.poruwa}ට\nඋත්සවය ${INVITATION.time.ceremonyStart} - ${INVITATION.time.ceremonyEnd}`,
                           },
                           {
                             icon: MapPin,
